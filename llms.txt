@@ -1,21 +1,2 @@
-# Aline Fernanda - Nutricionista Clínica e Comportamental
 
-> Nutricionista em Curitiba (Av. Batel, 1230, bairro Batel), CRN-8 10069, formada pela UFPR, com 5 anos de atendimento hospitalar (residência no CHC-UFPR e Hospital INC) e formação em nutrição comportamental. Atende mulheres que querem emagrecer de forma sustentável, presencialmente no Batel e online. Atendimento particular, sem convênio. Agendamento pelo WhatsApp (41) 99517-2214.
-
-## Páginas principais
-- [Início](https://alinefernandanutri.com.br/): nutricionista em Curitiba para emagrecimento feminino
-- [Sobre](https://alinefernandanutri.com.br/sobre/): formação, trajetória e valores
-- [Acompanhamento nutricional em Curitiba](https://alinefernandanutri.com.br/acompanhamento-nutricional-curitiba/): trimestral ou semestral, suporte semanal
-- [Consulta com nutricionista em Curitiba](https://alinefernandanutri.com.br/consulta-nutricionista-curitiba/): consulta única com 45 dias de suporte
-- [Emagrecimento feminino em Curitiba](https://alinefernandanutri.com.br/emagrecimento-feminino-curitiba/)
-- [Nutricionista comportamental em Curitiba](https://alinefernandanutri.com.br/nutricionista-comportamental-curitiba/): compulsão alimentar e fome emocional
-- [Nutricionista no Batel](https://alinefernandanutri.com.br/nutricionista-batel-curitiba/)
-- [Nutricionista online](https://alinefernandanutri.com.br/nutricionista-online/)
-- [Depoimentos](https://alinefernandanutri.com.br/depoimentos/): avaliações no Google e no AvaliaMed
-- [Dúvidas frequentes](https://alinefernandanutri.com.br/perguntas-frequentes/)
-- [Contato](https://alinefernandanutri.com.br/contato/)
-
-## Blog
-- [Nutrição comportamental: o que é e como funciona](https://alinefernandanutri.com.br/nutricao-comportamental/): o que é, como funciona na prática, se ajuda a emagrecer e para quem é indicada
-- [Por que não consigo emagrecer? 7 motivos que travam o peso](https://alinefernandanutri.com.br/por-que-nao-consigo-emagrecer/): os motivos mais comuns que travam o emagrecimento da mulher e como descobrir qual é o seu caso
-- [Engordei depois da gravidez: como emagrecer no pós-parto](https://alinefernandanutri.com.br/emagrecer-pos-parto/): quanto tempo leva, como emagrecer amamentando e o que funciona no pós-parto
+- [Dá para emagrecer sem caneta? O que funciona de verdade](https://alinefernandanutri.com.br/emagrecer-sem-caneta/): por que o peso trava e o que funciona para emagrecer sem caneta emagrecedora
