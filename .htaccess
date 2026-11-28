@@ -1,6 +1,7 @@
 # ===== Aline Fernanda Nutricionista — Hostinger (estrutura flat) =====
 Options -Indexes
 RewriteEngine On
+AddCharset UTF-8 .txt
 
 # Força HTTPS
 RewriteCond %{HTTPS} !=on
